@@ -109,6 +109,7 @@
   }
   .top-cta:hover{background:var(--accent);border-color:var(--accent);color:var(--paper);}
   @media(max-width:760px){.topnav{display:none;}}
+  @media(max-width:340px){.brand{font-size:13px;gap:8px;white-space:nowrap;} .top-cta{font-size:9.5px;letter-spacing:0.04em;padding:6px 10px;white-space:nowrap;}}
 
   /* ---------- side index rail ---------- */
   .rail{
@@ -246,6 +247,7 @@
   .case-head{display:grid;grid-template-columns:1fr 320px;gap:40px;align-items:end;margin-bottom:44px;}
   .case-head>div{min-width:0;}
   @media(max-width:860px){.case-head{grid-template-columns:1fr;}}
+  @media(max-width:400px){.case-head h2.display{font-size:8.2vw;}}
   .eyebrow{
     display:inline-flex;align-items:center;gap:9px;
     font-family:'IBM Plex Mono',monospace;font-size:11px;
@@ -317,6 +319,20 @@
     margin-top:12px;font-family:'IBM Plex Mono',monospace;
     font-size:11px;letter-spacing:0.05em;color:var(--ink-soft);
     text-transform:uppercase;
+  }
+  /* silent preview loops: the still stays underneath until the video is playing */
+  .frame video.loop{opacity:0;transition:opacity .4s ease;pointer-events:none;}
+  .frame video.loop.on{opacity:1;}
+  /* timestamped stills */
+  .timed{margin:0;}
+  .timed figcaption{
+    margin-top:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;
+    letter-spacing:0.05em;color:var(--ink-soft);
+  }
+  .timed figcaption b{font-weight:500;color:var(--accent);margin-right:6px;}
+  @media(max-width:480px){
+    .g-4.two-up{grid-template-columns:repeat(2,1fr);}
+    .two-up .play{font-size:clamp(7.5px,2.4vw,10px);letter-spacing:0.02em;padding:5px 8px;white-space:nowrap;}
   }
   .ig-carousel{
     position:relative;align-self:start;border:1px solid var(--line);border-radius:8px;
@@ -410,15 +426,6 @@
   @media(max-width:520px){.stats,.stats.cols-3{grid-template-columns:1fr;}}
 
   /* experience timeline */
-  .xp{list-style:none;margin:34px 0 0;padding:0;border-top:1px solid var(--line);}
-  .xp li{
-    display:grid;grid-template-columns:130px 1fr;gap:16px;
-    padding:15px 0;border-bottom:1px solid var(--line);
-  }
-  .xp .mono{color:var(--ink-soft);padding-top:2px;}
-  .xp h4{margin:0;font-size:14.5px;font-weight:600;}
-  .xp p{margin:3px 0 0;font-size:13px;color:var(--ink-soft);line-height:1.5;}
-  @media(max-width:520px){.xp li{grid-template-columns:1fr;gap:4px;}}
 
   /* receipts strip */
   .receipts{margin-top:44px;padding-top:30px;border-top:1px dashed var(--line-strong);}
@@ -522,6 +529,7 @@
   <a href="#raw-garden" data-rail="raw-garden" aria-label="Raw Garden"></a>
   <a href="#chase" data-rail="chase" aria-label="Chaz Bowker"></a>
   <a href="#sets" data-rail="sets" aria-label="SETS"></a>
+  <a href="#leef" data-rail="leef" aria-label="LEEF"></a>
   <a href="#lovebug" data-rail="lovebug" aria-label="Lovebug"></a>
   <a href="#cold-call" data-rail="cold-call" aria-label="Cold Call"></a>
   <a href="#cortex" data-rail="cortex" aria-label="Cortex"></a>
@@ -553,6 +561,7 @@
       <a class="chip" href="#raw-garden" style="--c:#A98B3F"><i></i>Raw Garden <span class="mono">Cannabis</span></a>
       <a class="chip" href="#chase" style="--c:#2F6E3E"><i></i>Chaz Bowker <span class="mono">Athlete / Ads</span></a>
       <a class="chip" href="#sets" style="--c:#D14E2C"><i></i>SETS <span class="mono">Fitness</span></a>
+      <a class="chip" href="#leef" style="--c:#6B7A4A"><i></i>LEEF <span class="mono">Event + Film</span></a>
       <a class="chip" href="#lovebug" style="--c:#9D8BC7"><i></i>Lovebug <span class="mono">Apparel</span></a>
       <a class="chip" href="#cold-call" style="--c:#4E7E9B"><i></i>Cold Call <span class="mono">Skate</span></a>
       <a class="chip" href="#cortex" style="--c:#3E8E62"><i></i>Cortex <span class="mono">Retail + Art</span></a>
@@ -591,7 +600,7 @@
     <div class="case-copy reveal" style="max-width:680px;margin-bottom:32px;">
       <p>Creative and social lead for one of California's largest cannabis brands. I owned <strong>strategy and content production for all social channels</strong>, four major product launches including the Sprout, and a full company rebrand. I also designed the retail <strong>packaging for the "Sauce" cartridge line</strong>, physical product sold at dispensaries across California, not just a social asset. All of it in a heavily regulated industry with no paid ads to lean on. The strategy turned the account's multi-year follower decline into growth and produced the highest performing posts in brand history.</p>
       <p>Beyond the camera I built a seven pillar content system across a three account ecosystem, the <strong>Wildlife Experts</strong> creator ambassador program designed to route around cannabis algorithm restrictions, and quarterly analytics reporting benchmarked against industry engagement standards. The top ambassador reel hit 3.3M views.</p>
-      <p>Everything below was shot, edited, and designed by me. Product, lifestyle, farm documentation, and campaign design. Raw Garden remains a creative services client today.</p>
+      <p>Everything below was shot, edited, and designed by me. Product, lifestyle, farm documentation, and campaign design. Raw Garden still hires me for photography.</p>
     </div>
     <div class="stats reveal">
       <div class="stat"><b>8.28%</b><span>Post engagement, doubled from 4.5% and now 2.4× the industry benchmark</span></div>
@@ -701,19 +710,19 @@
       <div>
         <ul class="meta-list">
           <li><span>Role</span><b>Director / Shooter / Editor</b></li>
-          <li><span>Brands</span><b>DraftKings · Dove · On</b></li>
+          <li><span>Brands</span><b>Dove · DraftKings · On</b></li>
           <li><span>Platform</span><b>@chazonehunit · 175K · Verified</b></li>
         </ul>
       </div>
     </div>
     <div class="case-copy reveal" style="max-width:680px;margin-bottom:40px;">
-      <p>Ad production for golf personality <strong>Chaz Bowker</strong>. I concept, shoot, and edit vertical spots for national brands including <strong>DraftKings</strong> (story ads plus a World Cup reel), <strong>Dove</strong>, and <strong>On</strong> nicotine pouches. Every spot ships as an <strong>FTC-compliant paid partnership</strong> with disclosure tags and mandated warning cards, running live on his <a href="https://www.instagram.com/chazonehunit/" target="_blank" rel="noopener">verified 175K follower account</a> and the Chazzy Golf YouTube series. Personality first creative built to perform in feed.</p>
+      <p>Ad production for golf personality <strong>Chaz Bowker</strong>. I concept, shoot, and edit vertical spots for national brands including <strong>Dove</strong>, <strong>DraftKings</strong> (story ads plus a World Cup reel), and <strong>On</strong> nicotine pouches. Every spot ships as an <strong>FTC-compliant paid partnership</strong> with disclosure tags and mandated warning cards, running live on his <a href="https://www.instagram.com/chazonehunit/" target="_blank" rel="noopener">verified 175K follower account</a> and the Chazzy Golf YouTube series. Personality first creative built to perform in feed.</p>
     </div>
     <div class="grid g-4 reveal">
-      <a class="frame r-916" href="https://drive.google.com/file/d/1uYAvOWBojdPbSsMbNfbafnfyHfFdkv8Z/view" target="_blank" rel="noopener"><span class="play">DraftKings</span><img src="img/46.jpg" alt="DraftKings story ad with Chaz Bowker" loading="lazy"><span class="tag">cb-dk-story</span></a>
       <a class="frame r-916" href="https://drive.google.com/file/d/1lIQwcNRlfMgx0ns1EC-YhRL1mvgpZ3UT/view" target="_blank" rel="noopener"><span class="play">Dove</span><img src="img/47.jpg" alt="Dove ad with Chaz Bowker" loading="lazy"><span class="tag">cb-dove</span></a>
-      <a class="frame r-916" href="https://drive.google.com/file/d/1eOWU0hn-VcH_FFi0Lcj7tEWZVUAO55tA/view" target="_blank" rel="noopener"><span class="play">On · Driver stretch</span><img src="img/48.jpg" alt="On nicotine pouches driver stretch ad" loading="lazy"><span class="tag">cb-on</span></a>
+      <a class="frame r-916" href="https://drive.google.com/file/d/1uYAvOWBojdPbSsMbNfbafnfyHfFdkv8Z/view" target="_blank" rel="noopener"><span class="play">DraftKings</span><img src="img/46.jpg" alt="DraftKings story ad with Chaz Bowker" loading="lazy"><span class="tag">cb-dk-story</span></a>
       <a class="frame r-916" href="https://drive.google.com/file/d/10kLoycx9Eqzg_vxmjbFjqbgHgFQbNvCS/view" target="_blank" rel="noopener"><span class="play">World Cup reel</span><img src="img/49.jpg" alt="DraftKings World Cup reel" loading="lazy"><span class="tag">cb-worldcup</span></a>
+      <a class="frame r-916" href="https://drive.google.com/file/d/1eOWU0hn-VcH_FFi0Lcj7tEWZVUAO55tA/view" target="_blank" rel="noopener"><span class="play">On · Driver stretch</span><img src="img/48.jpg" alt="On nicotine pouches driver stretch ad" loading="lazy"><span class="tag">cb-on</span></a>
     </div>
     <p class="grid-note">Tap any spot to watch the full vertical cut</p>
   </div>
@@ -752,6 +761,54 @@
       <a class="frame r-916" href="https://drive.google.com/file/d/17YOscZZputvrJ_jGWUEUk9j95dItTTE2/view" target="_blank" rel="noopener"><span class="play">First workout</span><img src="img/55.jpg" alt="First workout at SETS video" loading="lazy"><span class="tag">sets-first-workout</span></a>
       <a class="frame r-916" href="https://drive.google.com/file/d/1qxD80Jre9L1dYkHZOnpCYFqOLQl0u-OL/view" target="_blank" rel="noopener"><span class="play">Paid media</span><img src="img/56.jpg" alt="SETS January paid media video" loading="lazy"><span class="tag">sets-paid-media</span></a>
       <a class="frame r-916" href="https://drive.google.com/file/d/127w0wq2JTupM0_Gu9pGPAFUO9hf_lrLW/view" target="_blank" rel="noopener"><span class="play">Leg lab</span><img src="img/57.jpg" alt="SETS Leg Lab video" loading="lazy"><span class="tag">sets-leg-lab</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LEEF ================= -->
+<section class="case" id="leef" data-accent="#6B7A4A">
+  <div class="wrap">
+    <div class="case-head">
+      <div>
+        <span class="eyebrow">Event · Film + Photo</span>
+        <h2 class="display">LEEF</h2>
+      </div>
+      <div>
+        <ul class="meta-list">
+          <li><span>Role</span><b>Photo · Video · Edit</b></li>
+          <li><span>Event</span><b>Investor Day 2026</b></li>
+          <li><span>Location</span><b>Salisbury Canyon Ranch, CA</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="case-copy reveal" style="max-width:680px;margin-bottom:40px;">
+      <p>One ranch. One day. <strong>Twelve hours of shooting.</strong> LEEF brought its investors out to Salisbury Canyon Ranch and I was there from the morning fields to the campfire. A panel, a horseback ride past the barn, dinner under string lights with a cowboy poet on the mic, and s'mores after dark.</p>
+      <p>I shot it and I edited it. That one day turned into a <strong>three minute highlight film, vertical social films, captioned panel clips, and 50 photo selects</strong>. The films sell the place. The clips carry the conversation.</p>
+    </div>
+    <p class="grid-note" style="margin:0 0 12px;">Highlight film</p>
+    <a class="frame r-169 reveal" href="https://www.youtube.com/watch?v=5RHs0PGG7a4" data-loop="vid/leef-highlight.mp4" target="_blank" rel="noopener"><span class="play">Ranch Day · 3:15</span><img src="img/95.jpg" alt="LEEF Ranch Day highlight film, long dinner table under string lights" loading="lazy"><span class="tag">leef-highlight</span></a>
+    <p class="grid-note" style="margin:26px 0 12px;">Social</p>
+    <div class="grid g-4 two-up reveal">
+      <a class="frame r-916" href="https://drive.google.com/file/d/18qSWVqqZXLgLPsMesovtke0k-A2vJTbq/view" data-loop="vid/leef-ranch.mp4" target="_blank" rel="noopener"><span class="play">This is the ranch</span><img src="img/86.jpg" alt="LEEF social film, horses at Salisbury Canyon Ranch" loading="lazy"><span class="tag">leef-social-ranch</span></a>
+      <a class="frame r-916" href="https://drive.google.com/file/d/1A-w5R4dEZlgsQ6q-FOdjBxJwhMWlYzmk/view" data-loop="vid/leef-connection.mp4" target="_blank" rel="noopener"><span class="play">The connection</span><img src="img/87.jpg" alt="LEEF social film, campfire at Salisbury Canyon Ranch after dark" loading="lazy"><span class="tag">leef-social-connection</span></a>
+      <a class="frame r-916" href="https://drive.google.com/file/d/1AeQ_tXBEfQic2KTVvHoUh-dQfd72_cbY/view" data-loop="vid/leef-panel-hirsh.mp4" target="_blank" rel="noopener"><span class="play">Panel clip · Hirsh</span><img src="img/88.jpg" alt="LEEF Investor Day panel clip with Hirsh Jain, captioned vertical video" loading="lazy"><span class="tag">leef-panel-hirsh</span></a>
+      <a class="frame r-916" href="https://drive.google.com/file/d/1G3XMS0iPI2plF4cxt3LuP4xxXXdt3vj6/view" data-loop="vid/leef-panel-jesse.mp4" target="_blank" rel="noopener"><span class="play">Panel clip · Jesse</span><img src="img/89.jpg" alt="LEEF Investor Day panel clip with Jesse, captioned vertical video" loading="lazy"><span class="tag">leef-panel-jesse</span></a>
+    </div>
+    <div class="grid g-2 reveal" style="margin-top:14px;">
+      <a class="frame r-169" href="https://www.youtube.com/watch?v=z82U_pYhKQk" target="_blank" rel="noopener"><span class="play">55 min</span><img src="img/96.jpg" alt="LEEF Investor Day panel on interstate commerce and international exports, full video on YouTube" loading="lazy"><span class="tag">leef-full-panel</span></a>
+      <div class="case-copy" style="align-self:center;font-size:14.5px;">
+        <p style="margin:0;"><strong>The full conversation.</strong> Jesse Redmond and Hirsh Jain on where cannabis policy goes next. The full panel and the highlight film are both live on <a href="https://www.youtube.com/@LEEF_Brands" target="_blank" rel="noopener">LEEF's YouTube channel</a>.</p>
+      </div>
+    </div>
+    <p class="grid-note" style="margin:26px 0 12px;">The day, by the clock</p>
+    <div class="grid g-2 reveal">
+      <figure class="timed"><div class="frame r-169"><img src="img/90.jpg" alt="Salisbury Canyon Ranch and its fields seen from the hills above" loading="lazy"><span class="tag">leef-valley</span></div><figcaption><b>11:34 AM</b> The ranch from the hills</figcaption></figure>
+      <figure class="timed"><div class="frame r-169"><img src="img/91.jpg" alt="Riders on horseback in front of the barn at Salisbury Canyon Ranch" loading="lazy"><span class="tag">leef-riders</span></div><figcaption><b>2:33 PM</b> Saddled up at the barn</figcaption></figure>
+    </div>
+    <div class="grid g-3 reveal" style="margin-top:14px;">
+      <figure class="timed"><div class="frame r-34"><img src="img/92.jpg" alt="Cannabis plant in the field with golden hills behind it" loading="lazy"><span class="tag">leef-field</span></div><figcaption><b>3:35 PM</b> Field portrait</figcaption></figure>
+      <figure class="timed"><div class="frame r-34"><img src="img/93.jpg" alt="Guests gathered under string lights at dusk" loading="lazy"><span class="tag">leef-dusk</span></div><figcaption><b>6:28 PM</b> String lights on</figcaption></figure>
+      <figure class="timed"><div class="frame r-34"><img src="img/94.jpg" alt="Guests making s'mores by candlelight" loading="lazy"><span class="tag">leef-smores</span></div><figcaption><b>8:02 PM</b> S'mores by candlelight</figcaption></figure>
     </div>
   </div>
 </section>
@@ -891,15 +948,7 @@
       <h2 class="display">About</h2>
       <p>I'm Gavin, based in <strong>Santa Barbara</strong>. I've spent the last seven years in creative marketing on both sides of the table. In-house as <strong>Creative Marketing Lead at Raw Garden</strong>, and independently shooting content for clients like <strong>Mindgarden</strong>, <strong>Cold Call</strong>, and <strong>Cortex</strong>. Plus <strong>Savor</strong>, a retail delivery brand I co-founded and grew from zero through social alone. Building brands in the cannabis space taught me to grow audiences the hard way. Strict ad restrictions mean organic content, community, and creative that earns attention on its own.</p>
       <p>Off the clock I digitize <strong>Hi8 and MiniDV tape</strong> on vintage camcorders and FireWire era Macs. An analog habit that keeps my eye honest. And I chase snow whenever the season allows.</p>
-      <p><strong>Now:</strong> looking to bring that full-stack creative range to an in-house brand team, working across social, content, photography, video, and brand storytelling. Also booking freelance photo and content work.</p>
-      <ul class="xp">
-        <li><span class="mono">2025 to Now</span><div><h4>Freelance Creative · Photo, Video, Social &amp; Brand</h4><p>Retained by Raw Garden for creative services; content and campaigns for Lovebug, Cold Call, Cortex, and Chaz Bowker; full brand identity (logo through system) for SETS Training Studio.</p></div></li>
-        <li><span class="mono">2024 to 2025</span><div><h4>Raw Garden · Creative Marketing Lead</h4><p>Social strategy, all content production, and analytics. Doubled IG engagement (4.5%→8%+) and held it at 2.4× the industry benchmark, reversed a multi-year follower decline, led four launches, oversaw full rebrand.</p></div></li>
-        <li><span class="mono">2023 to Now</span><div><h4>Mindgarden · Photo &amp; Content</h4><p>Ongoing photography and content production for the branding studio and its clients, including Cortex.</p></div></li>
-        <li><span class="mono">2022 to 2024</span><div><h4>Hashy · Brand Development Specialist</h4><p>Short-form video and growth strategy for a cannabis software/hardware startup.</p></div></li>
-        <li><span class="mono">2019 to 2023</span><div><h4>Savor · Co-Founder</h4><p>Built a premium retail delivery brand from scratch through social, community, and influencer work.</p></div></li>
-        <li><span class="mono">2019</span><div><h4>Santa Barbara City College</h4><p>AA, Business Administration &amp; Marketing. Entrepreneurship, social media marketing, graphic design.</p></div></li>
-      </ul>
+      <p><strong>Now:</strong> looking to bring that full-stack creative range to a brand or agency team, working across social, content, photography, video, and brand storytelling. Also booking freelance photo and content work.</p>
     </div>
     <div>
       <div class="frame r-43" style="margin-bottom:26px;"><img src="img/35.jpg" alt="Gavin Murphy headshot" loading="lazy" style="object-position:center 15%;"><span class="tag">headshot</span></div>
@@ -1000,6 +1049,39 @@
       f.appendChild(front); f.appendChild(back);
       ring.appendChild(f);
     });
+  })();
+
+  // Silent preview loops. Each file is fetched whole near the viewport and played from memory,
+  // because the host does not serve byte ranges and Safari will not stream without them.
+  (function(){
+    const tiles = document.querySelectorAll('[data-loop]');
+    const saveData = navigator.connection && navigator.connection.saveData;
+    if(!tiles.length || reduceMotion || saveData) return;
+    const sync = t=>{
+      if(!t._v) return;
+      if(t._show && !document.hidden){ const p = t._v.play(); if(p) p.catch(()=>{}); }
+      else t._v.pause();
+    };
+    const load = async t=>{
+      try{
+        const r = await fetch(t.dataset.loop);
+        if(!r.ok) return;
+        const v = document.createElement('video');
+        v.className = 'loop'; v.muted = true; v.loop = true; v.playsInline = true;
+        v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.setAttribute('aria-hidden','true');
+        v.addEventListener('playing', ()=>v.classList.add('on'), {once:true});
+        v.src = URL.createObjectURL(new Blob([await r.blob()],{type:'video/mp4'}));
+        t.appendChild(v); t._v = v; sync(t);
+      }catch(e){ /* the still image stays */ }
+    };
+    const near = new IntersectionObserver(es=>es.forEach(e=>{
+      if(e.isIntersecting){ near.unobserve(e.target); load(e.target); }
+    }),{rootMargin:'400px 0px'});
+    const seen = new IntersectionObserver(es=>es.forEach(e=>{
+      e.target._show = e.isIntersecting; sync(e.target);
+    }),{threshold:0.25});
+    tiles.forEach(t=>{ near.observe(t); seen.observe(t); });
+    document.addEventListener('visibilitychange', ()=>tiles.forEach(sync));
   })();
 
   // Instagram-style carousel dots
