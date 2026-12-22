@@ -231,6 +231,18 @@
     background:var(--c,var(--ink));flex:none;
   }
   .chip .mono{font-size:10px;color:var(--ink-soft);}
+  .index-label{
+    flex-basis:100%;font-family:'IBM Plex Mono',monospace;font-size:10.5px;
+    letter-spacing:0.07em;text-transform:uppercase;color:var(--ink-soft);margin-top:6px;
+  }
+  .index-label:first-child{margin-top:0;}
+  /* results strip under the intro */
+  .results{margin-top:40px;}
+  .results .stats{margin:0;}
+  .results a.stat{display:block;text-decoration:none;color:inherit;background:var(--paper);transition:transform .2s ease,border-color .2s ease;}
+  .results a.stat:hover{transform:translateY(-2px);border-color:var(--c);}
+  .results .stat b{color:var(--c);}
+  @media(max-width:520px){.results .stats{grid-template-columns:repeat(2,1fr);gap:10px;}.results .stat{padding:14px 14px;}.results .stat b{font-size:26px;}.results .stat span{font-size:9.5px;}}
   .chip:hover{transform:translateY(-2px);border-color:var(--c,var(--ink));}
 
   /* ---------- capabilities ---------- */
@@ -528,11 +540,12 @@
   <a href="#top" data-rail="top" aria-label="Top"></a>
   <a href="#raw-garden" data-rail="raw-garden" aria-label="Raw Garden"></a>
   <a href="#chase" data-rail="chase" aria-label="Chaz Bowker"></a>
+  <a href="#cortex" data-rail="cortex" aria-label="Cortex"></a>
   <a href="#sets" data-rail="sets" aria-label="SETS"></a>
   <a href="#leef" data-rail="leef" aria-label="LEEF"></a>
-  <a href="#lovebug" data-rail="lovebug" aria-label="Lovebug"></a>
+  <a href="#evasive" data-rail="evasive" aria-label="Evasive Threads"></a>
   <a href="#cold-call" data-rail="cold-call" aria-label="Cold Call"></a>
-  <a href="#cortex" data-rail="cortex" aria-label="Cortex"></a>
+  <a href="#lovebug" data-rail="lovebug" aria-label="Lovebug"></a>
   <a href="#events" data-rail="events" aria-label="Events"></a>
   <a href="#about" data-rail="about" aria-label="About"></a>
 </nav>
@@ -556,15 +569,27 @@
 
 <section class="hero-intro">
   <div class="wrap">
-    <p class="hero-sub"><strong>Social-first strategy, photography, video, and design</strong>, with the production muscle to ship all of it myself. Over the last few years I've built content for cannabis, apparel, retail, fitness, and athlete brands, each with a completely different look and audience.</p>
+    <p class="hero-sub"><strong>Social-first strategy, photography, video, and design</strong>, with the production muscle to ship all of it myself. Over the last few years I've built content for cannabis, apparel, retail, fitness, and athlete brands, each with a completely different look and audience. Most of it runs side by side through my studio, <strong>Savor Productions</strong>, and sometimes two clients end up in the same drop.</p>
+    <div class="results">
+      <p class="grid-note" style="margin:0 0 12px;">Results, from the work below</p>
+      <div class="stats">
+        <a class="stat" href="#raw-garden" style="--c:#A98B3F"><b>8.28%</b><span>Raw Garden engagement, 2.4× the industry benchmark</span></a>
+        <a class="stat" href="#cold-call" style="--c:#4E7E9B"><b>15K</b><span>Cold Call premiere edit, on a 3.3K follower account</span></a>
+        <a class="stat" href="#cold-call" style="--c:#4E7E9B"><b>11.8K</b><span>Cold Call × Evasive Threads drop, one reel for two clients</span></a>
+        <a class="stat" href="#evasive" style="--c:#7B5B3A"><b>6.3K</b><span>Evasive Threads reel, about 25× its follower count</span></a>
+      </div>
+    </div>
     <div class="index-row">
+      <span class="index-label">In house</span>
       <a class="chip" href="#raw-garden" style="--c:#A98B3F"><i></i>Raw Garden <span class="mono">Cannabis</span></a>
+      <span class="index-label">Client work · Savor Productions</span>
       <a class="chip" href="#chase" style="--c:#2F6E3E"><i></i>Chaz Bowker <span class="mono">Athlete / Ads</span></a>
+      <a class="chip" href="#cortex" style="--c:#3E8E62"><i></i>Cortex <span class="mono">Retail + Art</span></a>
       <a class="chip" href="#sets" style="--c:#D14E2C"><i></i>SETS <span class="mono">Fitness</span></a>
       <a class="chip" href="#leef" style="--c:#6B7A4A"><i></i>LEEF <span class="mono">Event + Film</span></a>
-      <a class="chip" href="#lovebug" style="--c:#9D8BC7"><i></i>Lovebug <span class="mono">Apparel</span></a>
+      <a class="chip" href="#evasive" style="--c:#7B5B3A"><i></i>Evasive Threads <span class="mono">Embroidery</span></a>
       <a class="chip" href="#cold-call" style="--c:#4E7E9B"><i></i>Cold Call <span class="mono">Skate</span></a>
-      <a class="chip" href="#cortex" style="--c:#3E8E62"><i></i>Cortex <span class="mono">Retail + Art</span></a>
+      <a class="chip" href="#lovebug" style="--c:#9D8BC7"><i></i>Lovebug <span class="mono">Apparel</span></a>
       <a class="chip" href="#events" style="--c:#8A3B4C"><i></i>Events <span class="mono">Food + Bev</span></a>
     </div>
   </div>
@@ -607,6 +632,29 @@
       <div class="stat"><b>4.06M</b><span>Profile views YTD 2025, up 404% year over year</span></div>
       <div class="stat"><b>257K</b><span>Views on the highest viewed post in brand history</span></div>
       <div class="stat"><b>122K</b><span>Followers, a multi-year decline reversed to growth</span></div>
+    </div>
+    <div class="shelf reveal" style="margin:0 0 44px;padding-top:0;border-top:none;">
+      <div class="shelf-head">
+        <span class="mono">Strategy, the system behind the numbers</span>
+        <p>A three account ecosystem, a creator program, and quarterly reporting benchmarked against the industry.</p>
+      </div>
+      <div class="stats cols-3" style="margin:0 0 14px;">
+        <div class="stat"><b>257K</b><span>@rawgarden, the main account. Top post in brand history</span></div>
+        <div class="stat"><b>131K</b><span>@rawgarden.supply, merch only. No cannabis content, so it can run paid media</span></div>
+        <div class="stat"><b>55K</b><span>@rawgarden.farm, cultivation and process. Reaches an audience the main account cannot</span></div>
+      </div>
+      <p class="grid-note" style="margin:22px 0 12px;">Wildlife Experts, the creator ambassador program. Skaters, riders, and builders posting from their own accounts, reaching past cannabis algorithm restrictions.</p>
+      <div class="receipt-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,220px));">
+        <figure class="receipt" style="margin:0"><div class="phone"><img src="img/60.jpg" alt="Wildlife Experts ambassador reel, skateboarding, 3.3M views" loading="lazy"></div><figcaption><b>3.3M views</b> on the skate reel</figcaption></figure>
+        <figure class="receipt" style="margin:0"><div class="phone"><img src="img/61.jpg" alt="Wildlife Experts ambassador reel, trail maintenance, 180K views" loading="lazy"></div><figcaption><b>180K views</b> on the trail build reel</figcaption></figure>
+        <figure class="receipt" style="margin:0"><div class="phone"><img src="img/62.jpg" alt="Wildlife Experts ambassador reel, motocross, 37.8K views" loading="lazy"></div><figcaption><b>37.8K views</b> on the moto reel</figcaption></figure>
+      </div>
+      <div class="grid g-2" style="margin-top:22px;">
+        <div class="frame r-169"><img src="img/59.jpg" alt="Raw Garden Social Media Analytics 2025 YTD deck cover" loading="lazy"><span class="tag">rg-analytics-deck</span></div>
+        <div class="case-copy" style="align-self:center;font-size:14.5px;">
+          <p style="margin:0;"><strong>Quarterly reporting.</strong> I write the analytics decks too. Engagement peaked at <strong>12.77%</strong> against a 0.6 to 2.5% cannabis norm and a 3.5% all industry average.</p>
+        </div>
+      </div>
     </div>
     <p class="grid-note" style="margin:0 0 12px;">Video</p>
     <div class="grid g-3 reveal">
@@ -659,29 +707,6 @@
       </div>
       </div>
     </div>
-    <div class="shelf">
-      <div class="shelf-head">
-        <span class="mono">Strategy, the system behind the numbers</span>
-        <p>A three account ecosystem, a creator program, and quarterly reporting benchmarked against the industry.</p>
-      </div>
-      <div class="stats cols-3" style="margin:0 0 14px;">
-        <div class="stat"><b>257K</b><span>@rawgarden, the main account. Top post in brand history</span></div>
-        <div class="stat"><b>131K</b><span>@rawgarden.supply, merch only. No cannabis content, so it can run paid media</span></div>
-        <div class="stat"><b>55K</b><span>@rawgarden.farm, cultivation and process. Reaches an audience the main account cannot</span></div>
-      </div>
-      <p class="grid-note" style="margin:22px 0 12px;">Wildlife Experts, the creator ambassador program. Skaters, riders, and builders posting from their own accounts, reaching past cannabis algorithm restrictions.</p>
-      <div class="receipt-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,220px));">
-        <figure class="receipt" style="margin:0"><div class="phone"><img src="img/60.jpg" alt="Wildlife Experts ambassador reel, skateboarding, 3.3M views" loading="lazy"></div><figcaption><b>3.3M views</b> on the skate reel</figcaption></figure>
-        <figure class="receipt" style="margin:0"><div class="phone"><img src="img/61.jpg" alt="Wildlife Experts ambassador reel, trail maintenance, 180K views" loading="lazy"></div><figcaption><b>180K views</b> on the trail build reel</figcaption></figure>
-        <figure class="receipt" style="margin:0"><div class="phone"><img src="img/62.jpg" alt="Wildlife Experts ambassador reel, motocross, 37.8K views" loading="lazy"></div><figcaption><b>37.8K views</b> on the moto reel</figcaption></figure>
-      </div>
-      <div class="grid g-2" style="margin-top:22px;">
-        <div class="frame r-169"><img src="img/59.jpg" alt="Raw Garden Social Media Analytics 2025 YTD deck cover" loading="lazy"><span class="tag">rg-analytics-deck</span></div>
-        <div class="case-copy" style="align-self:center;font-size:14.5px;">
-          <p style="margin:0;"><strong>Quarterly reporting.</strong> I write the analytics decks too. Engagement peaked at <strong>12.77%</strong> against a 0.6 to 2.5% cannabis norm and a 3.5% all industry average.</p>
-        </div>
-      </div>
-    </div>
       <div class="receipts">
         <div class="receipts-head">
           <span class="mono">Receipts, live account performance</span>
@@ -725,6 +750,33 @@
       <a class="frame r-916" href="https://drive.google.com/file/d/1eOWU0hn-VcH_FFi0Lcj7tEWZVUAO55tA/view" data-loop="vid/chaz-on.mp4" target="_blank" rel="noopener"><span class="play">On · Driver stretch</span><img src="img/48.jpg" alt="On nicotine pouches driver stretch ad" loading="lazy"><span class="tag">cb-on</span></a>
     </div>
     <p class="grid-note">Tap any spot to watch the full vertical cut</p>
+  </div>
+</section>
+
+<!-- ================= CORTEX ================= -->
+<section class="case" id="cortex" data-accent="#3E8E62">
+  <div class="wrap">
+    <div class="case-head">
+      <div>
+        <span class="eyebrow">Retail · Art · Events</span>
+        <h2 class="display">Mindgarden/<wbr>Cortex</h2>
+      </div>
+      <div>
+        <ul class="meta-list">
+          <li><span>Role</span><b>Content producer</b></li>
+          <li><span>Scope</span><b>Soft-open campaign · Events · Photo · Video</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="case-copy reveal" style="max-width:680px;margin-bottom:40px;">
+      <p>One client, two rooms. <strong>Cortex</strong> is the storefront and art gallery out front. <strong>Mindgarden</strong> is the studio in back where everything gets designed and screen printed. I shoot both.</p>
+      <p>Soft open launch content, merch production in the studio, and <strong>Backyard Boogie</strong>, a community lowrider and funk vinyl show where Mindgarden ran live screen printing.</p>
+    </div>
+    <div class="grid g-3 reveal">
+      <a class="frame r-916" href="https://drive.google.com/file/d/1QqnjHz_sxf4X2tDs3MYiUQ2EKRDTEO_7/view" data-loop="vid/cortex-merch.mp4" target="_blank" rel="noopener"><span class="play">Merch BTS</span><img src="img/52.jpg" alt="Cortex soft open merch behind the scenes video" loading="lazy"><span class="tag">cx-merch-bts</span></a>
+      <a class="frame r-916" href="https://drive.google.com/file/d/1Y0DdHxswEimTNCxQoXFB7lZNsE0Op_04/view" data-loop="vid/cortex-promo.mp4" target="_blank" rel="noopener"><span class="play">Soft open promo</span><img src="img/53.jpg" alt="Cortex soft open social promo video" loading="lazy"><span class="tag">cx-promo</span></a>
+      <a class="frame r-916" href="https://drive.google.com/file/d/1ZvFW2zxNm4u2nxUCu8-N3l3horyAqZCy/view" data-loop="vid/cortex-boogie.mp4" target="_blank" rel="noopener"><span class="play">Backyard Boogie</span><img src="img/66.jpg" alt="Backyard Boogie lowrider and funk vinyl show, Santa Barbara" loading="lazy"><span class="tag">cx-backyard-boogie</span></a>
+    </div>
   </div>
 </section>
 
@@ -813,6 +865,70 @@
   </div>
 </section>
 
+<!-- ================= EVASIVE THREADS ================= -->
+<section class="case" id="evasive" data-accent="#7B5B3A">
+  <div class="wrap">
+    <div class="case-head">
+      <div>
+        <span class="eyebrow">Embroidery · Santa Barbara</span>
+        <h2 class="display">Evasive Threads</h2>
+      </div>
+      <div>
+        <ul class="meta-list">
+          <li><span>Role</span><b>Content · Paid ads · Strategy</b></li>
+          <li><span>Focus</span><b>Local lead generation</b></li>
+          <li><span>Top reel</span><b>6,337 views · 256 followers</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="case-copy reveal" style="max-width:680px;margin-bottom:40px;">
+      <p>A Santa Barbara custom embroidery shop, and every piece I make for it has one job: <strong>turn a local scroll into an order.</strong> Hats going under the needle, patches stitching in, the box going out the door. The content shows the craft up close and makes ordering feel easy.</p>
+      <p>I also consult on the <strong>ad budget</strong>. We look at what is actually bringing in leads and I shape the next round of content around it, so the spend goes behind what works. <strong>Built for paid ads and local lead generation</strong> from the first shot.</p>
+      <p>The reach goes well past the account. On about 256 followers, the hat build reel pulled <strong>6,337 views</strong>, nearly 25 times the follower count, and the Professional Tattoo order <strong>3,303</strong>. Most of those views come from people who do not follow the shop yet, which is the whole point. Their most viewed reel, <a href="#cold-call">11.8K views</a>, is a collab drop I shot with Cold Call.</p>
+    </div>
+    <div class="grid g-3 reveal">
+      <a class="frame r-916" href="https://drive.google.com/file/d/1BOk7xFnyE3AdXbaNBsYcXYwKX8MsiLJU/view" data-loop="vid/evasive-polar.mp4" target="_blank" rel="noopener"><span class="play">Polar Blastover</span><img src="img/97.jpg" alt="Evasive Threads embroidery machine stitching a patch onto a plaid cap" loading="lazy"><span class="tag">et-polar-blastover</span></a>
+      <a class="frame r-916" href="https://drive.google.com/file/d/1qoQoRdjMJ2VSdvsC6uxsE8q18Pmh9WXs/view" data-loop="vid/evasive-hat.mp4" target="_blank" rel="noopener"><span class="play">Hat build</span><img src="img/98.jpg" alt="Embroidery needle stitching a navy logo onto a cream hat at Evasive Threads" loading="lazy"><span class="tag">et-hat-build · 6.3K</span></a>
+      <div class="frame r-916"><img src="img/99.jpg" alt="Long shutter photo of an embroidery machine at Evasive Threads in pink and green light" loading="lazy"><span class="tag">et-long-shutter</span></div>
+    </div>
+    <p class="grid-note" style="margin:26px 0 12px;">The shop, from order to box</p>
+    <a class="frame r-169 reveal" href="https://drive.google.com/file/d/1-fydbRugaDZFnb617fEK4Pa6tc0k0XiZ/view" data-loop="vid/evasive-shop.mp4" target="_blank" rel="noopener"><span class="play">Order day · time lapse</span><img src="img/100.jpg" alt="Black and white fisheye time lapse of the Evasive Threads shop filling a custom hat order" loading="lazy"><span class="tag">et-shop-timelapse · 3.3K</span></a>
+  </div>
+</section>
+
+<!-- ================= COLD CALL ================= -->
+<section class="case" id="cold-call" data-accent="#4E7E9B">
+  <div class="wrap">
+    <div class="case-head">
+      <div>
+        <span class="eyebrow">Skate · Apparel</span>
+        <h2 class="display">Cold Call</h2>
+      </div>
+      <div>
+        <ul class="meta-list">
+          <li><span>Role</span><b>Photo · Video · Design · Events</b></li>
+          <li><span>Scope</span><b>Product drops + event content</b></li>
+          <li><span>Reach</span><b>15K views · 671 likes on premiere edit</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="case-copy reveal" style="max-width:680px;margin-bottom:40px;">
+      <p>Ongoing content for a Santa Barbara skate brand across two fronts. <strong>Product</strong>: campaign and lifestyle photography for tee drops like the Actycopter release, shot live on site. <strong>Events</strong>: full coverage of the <strong>"Ghosted" video premiere</strong>, a Cold Call × Lighthouse Skateshop party. That included a custom xerox textured event poster and the skate edit that pulled <strong>15K views and 671 likes</strong> on the brand's 3.3K follower account.</p>
+      <p>Then the drop that brought two of my clients together. <strong>Cold Call camo thermals, embroidered by Evasive Threads</strong> and sold at Lighthouse Skateshop. I shot and cut the launch reel, a chopper ride into a skate session, and the collab post pulled <strong>11.8K views and 375 likes</strong>.</p>
+    </div>
+    <div class="grid g-3 reveal">
+      <div class="frame r-34"><img src="img/25.jpg" alt="Cold Call Actycopter hoodie flat lay" loading="lazy"><span class="tag">cc-actycopter-hoodie</span></div>
+      <div class="frame r-34"><img src="img/26.jpg" alt="Cold Call Actycopter tee, on location" loading="lazy"><span class="tag">cc-actycopter-tee</span></div>
+      <div class="frame r-34"><img src="img/27.jpg" alt="Cold Call Actycopter tee drop, truck bed lifestyle" loading="lazy"><span class="tag">cc-actycopter-truck</span></div>
+    </div>
+    <div class="grid g-3 reveal" style="margin-top:14px;">
+      <div class="frame r-45"><img src="img/50.jpg" alt="Cold Call Ghosted premiere poster design" loading="lazy"><span class="tag">cc-poster</span></div>
+      <a class="frame r-45" href="https://drive.google.com/file/d/1rZTPlDcR013hMXtb5y0GlqEDohnLItEJ/view" data-loop="vid/cc-premiere.mp4" target="_blank" rel="noopener"><span class="play">Premiere edit</span><img src="img/51.jpg" alt="Cold Call Ghosted premiere skate edit" loading="lazy"><span class="tag">cc-premiere-edit · 15K</span></a>
+      <a class="frame r-45" href="https://drive.google.com/file/d/1VS_5u0zOEO0asRf1orEBYWTkK1fY8_9f/view" data-loop="vid/cc-camo-thermal.mp4" target="_blank" rel="noopener"><span class="play">Camo thermal drop</span><img src="img/101.jpg" alt="Rider in a Cold Call camo thermal on a chopper under Santa Barbara palms" loading="lazy"><span class="tag">cc-x-evasive · 11.8K</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ================= LOVEBUG ================= -->
 <section class="case" id="lovebug" data-accent="#9D8BC7">
   <div class="wrap">
@@ -855,64 +971,6 @@
   </div>
 </section>
 
-<!-- ================= COLD CALL ================= -->
-<section class="case" id="cold-call" data-accent="#4E7E9B">
-  <div class="wrap">
-    <div class="case-head">
-      <div>
-        <span class="eyebrow">Skate · Apparel</span>
-        <h2 class="display">Cold Call</h2>
-      </div>
-      <div>
-        <ul class="meta-list">
-          <li><span>Role</span><b>Photo · Design · Event coverage</b></li>
-          <li><span>Scope</span><b>Product drops + event content</b></li>
-          <li><span>Reach</span><b>15K views · 671 likes on premiere edit</b></li>
-        </ul>
-      </div>
-    </div>
-    <div class="case-copy reveal" style="max-width:680px;margin-bottom:40px;">
-      <p>Ongoing content for a Santa Barbara skate brand across two fronts. <strong>Product</strong>: campaign and lifestyle photography for tee drops like the Actycopter release, shot live on site. <strong>Events</strong>: full coverage of the <strong>"Ghosted" video premiere</strong>, a Cold Call × Lighthouse Skateshop party. That included a custom xerox textured event poster and the skate edit that pulled <strong>15K views and 671 likes</strong> on the brand's 3.3K follower account.</p>
-    </div>
-    <div class="grid g-3 reveal">
-      <div class="frame r-34"><img src="img/25.jpg" alt="Cold Call Actycopter hoodie flat lay" loading="lazy"><span class="tag">cc-actycopter-hoodie</span></div>
-      <div class="frame r-34"><img src="img/26.jpg" alt="Cold Call Actycopter tee, on location" loading="lazy"><span class="tag">cc-actycopter-tee</span></div>
-      <div class="frame r-34"><img src="img/27.jpg" alt="Cold Call Actycopter tee drop, truck bed lifestyle" loading="lazy"><span class="tag">cc-actycopter-truck</span></div>
-    </div>
-    <div class="grid g-2 reveal" style="margin-top:14px;">
-      <div class="frame r-45"><img src="img/50.jpg" alt="Cold Call Ghosted premiere poster design" loading="lazy"><span class="tag">cc-poster</span></div>
-      <a class="frame r-45" href="https://drive.google.com/file/d/1rZTPlDcR013hMXtb5y0GlqEDohnLItEJ/view" data-loop="vid/cc-premiere.mp4" target="_blank" rel="noopener"><span class="play">Premiere edit</span><img src="img/51.jpg" alt="Cold Call Ghosted premiere skate edit" loading="lazy"><span class="tag">cc-premiere-edit · 15K</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CORTEX ================= -->
-<section class="case" id="cortex" data-accent="#3E8E62">
-  <div class="wrap">
-    <div class="case-head">
-      <div>
-        <span class="eyebrow">Retail · Art · Events</span>
-        <h2 class="display">Mindgarden/<wbr>Cortex</h2>
-      </div>
-      <div>
-        <ul class="meta-list">
-          <li><span>Role</span><b>Content producer</b></li>
-          <li><span>Scope</span><b>Soft-open campaign · Events · Photo · Video</b></li>
-        </ul>
-      </div>
-    </div>
-    <div class="case-copy reveal" style="max-width:680px;margin-bottom:40px;">
-      <p>One client, two rooms. <strong>Cortex</strong> is the storefront and art gallery out front. <strong>Mindgarden</strong> is the studio in back where everything gets designed and screen printed. I shoot both.</p>
-      <p>Soft open launch content, merch production in the studio, and <strong>Backyard Boogie</strong>, a community lowrider and funk vinyl show where Mindgarden ran live screen printing.</p>
-    </div>
-    <div class="grid g-3 reveal">
-      <a class="frame r-916" href="https://drive.google.com/file/d/1QqnjHz_sxf4X2tDs3MYiUQ2EKRDTEO_7/view" data-loop="vid/cortex-merch.mp4" target="_blank" rel="noopener"><span class="play">Merch BTS</span><img src="img/52.jpg" alt="Cortex soft open merch behind the scenes video" loading="lazy"><span class="tag">cx-merch-bts</span></a>
-      <a class="frame r-916" href="https://drive.google.com/file/d/1Y0DdHxswEimTNCxQoXFB7lZNsE0Op_04/view" data-loop="vid/cortex-promo.mp4" target="_blank" rel="noopener"><span class="play">Soft open promo</span><img src="img/53.jpg" alt="Cortex soft open social promo video" loading="lazy"><span class="tag">cx-promo</span></a>
-      <a class="frame r-916" href="https://drive.google.com/file/d/1ZvFW2zxNm4u2nxUCu8-N3l3horyAqZCy/view" data-loop="vid/cortex-boogie.mp4" target="_blank" rel="noopener"><span class="play">Backyard Boogie</span><img src="img/66.jpg" alt="Backyard Boogie lowrider and funk vinyl show, Santa Barbara" loading="lazy"><span class="tag">cx-backyard-boogie</span></a>
-    </div>
-  </div>
-</section>
-
 <!-- ================= EVENTS ================= -->
 <section class="case" id="events" data-accent="#8A3B4C">
   <div class="wrap">
@@ -946,9 +1004,10 @@
   <div class="wrap">
     <div>
       <h2 class="display">About</h2>
-      <p>I'm Gavin, based in <strong>Santa Barbara</strong>. I've spent the last seven years in creative marketing on both sides of the table. In-house as <strong>Creative Marketing Lead at Raw Garden</strong>, and independently shooting content for clients like <strong>Mindgarden</strong>, <strong>Cold Call</strong>, and <strong>Cortex</strong>. Plus <strong>Savor</strong>, a retail delivery brand I co-founded and grew from zero through social alone. Building brands in the cannabis space taught me to grow audiences the hard way. Strict ad restrictions mean organic content, community, and creative that earns attention on its own.</p>
+      <p>I'm Gavin, based in <strong>Santa Barbara</strong>. I run strategy, shoots, and edits for several brands at once, each with its own voice and audience. A cannabis brand with 122K followers, a skate label, a local embroidery shop, and ad spots for a golf creator with 175K followers, often in the same week.</p>
+      <p>Seven years in creative marketing, on both sides of the table. In house as <strong>Creative Marketing Lead at Raw Garden</strong>, and through my studio, <strong>Savor Productions</strong>, for clients like <strong>Mindgarden</strong>, <strong>Cortex</strong>, <strong>Cold Call</strong>, <strong>Evasive Threads</strong>, and <strong>LEEF</strong>. Plus <strong>Savor</strong>, a retail delivery brand I co-founded and grew from zero through social alone. Building brands in the cannabis space taught me to grow audiences the hard way. Strict ad restrictions mean organic content, community, and creative that earns attention on its own.</p>
       <p>Off the clock I digitize <strong>Hi8 and MiniDV tape</strong> on vintage camcorders and FireWire era Macs. An analog habit that keeps my eye honest. And I chase snow whenever the season allows.</p>
-      <p><strong>Now:</strong> looking to bring that full-stack creative range to a brand or agency team, working across social, content, photography, video, and brand storytelling. Also booking freelance photo and content work.</p>
+      <p><strong>Now:</strong> looking to bring that full stack creative range to an agency or brand team, working across social, content, photography, video, and brand storytelling. Also booking freelance photo and content work.</p>
     </div>
     <div>
       <div class="frame r-43" style="margin-bottom:26px;"><img src="img/35.jpg" alt="Gavin Murphy headshot" loading="lazy" style="object-position:center 15%;"><span class="tag">headshot</span></div>
